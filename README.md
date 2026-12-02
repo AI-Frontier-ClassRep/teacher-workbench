@@ -5,24 +5,22 @@
   </picture>
 </a>
 
+**教师左膀右臂 2.3.1 免费版**现已支持 Windows 和 Apple 芯片 Mac。新用户可用手机号注册，已有账号可直接登录。
+
 <p>
-  <a href="https://download.iris-pro.com.cn/downloads/%E6%95%99%E5%B8%88%E5%B7%A6%E8%86%80%E5%8F%B3%E8%87%82-2.2.9.20261102.5.exe"><img src="assets/download-windows.png" width="150" alt="下载 Windows 版"></a>
-  <a href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.2.9-mac-arm64-test.dmg"><img src="assets/download-macos.png" width="150" alt="下载 Mac 测试版（Apple M 系列芯片）"></a>
+  <a href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.3.1-Windows-x64.exe"><img src="assets/download-windows.png" width="150" alt="免费下载 Windows 版"></a>
+  <a href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.3.1-macOS-arm64.dmg"><img src="assets/download-macos.png" width="150" alt="免费下载 Mac 版（Apple M 系列芯片）"></a>
 </p>
 
-[打开完整展示页 ↗](https://ai-frontier-classrep.github.io/teacher-workbench/) · [产品官网](https://accounts.iris-pro.com.cn/) · [安装说明](https://accounts.iris-pro.com.cn/pages/help.html#installation)
+[打开完整展示页 ↗](https://ai-frontier-classrep.github.io/teacher-workbench/) · [产品官网](https://teacher.iris-pro.com.cn/) · [安装说明](https://teacher.iris-pro.com.cn/pages/help.html#installation)
 
-<h2><sub><img src="assets/xiaohongshu-logo.webp" width="48" alt="小红书"></sub> 关注 AI 前沿课代表</h2>
+<h2><sub><img src="assets/studio-logo.png" width="42" alt=""></sub> 东升二中杨云帆科创名师工作室</h2>
 
-新模型、新工具怎么用在教学里？来小红书看实战拆解。
+<a href="assets/studio-wechat-qr.png"><img align="right" src="assets/studio-wechat-qr.png" width="128" alt="工作室微信公众号二维码"></a>
 
-<a href="https://ai-frontier-classrep.github.io/teacher-workbench/assets/xiaohongshu-profile-card.jpg"><img align="right" src="assets/xiaohongshu-qr.png" width="128" alt="用小红书扫一扫，关注 AI 前沿课代表"></a>
+工作室在河南洛阳，关注中小学课堂里的科创教学。我们开发了「教师左膀右臂」，帮老师备课、做课件，也把科学实验做成学生能动手操作的模拟。
 
-[**去小红书关注**](https://xhslink.com/m/79b0CqDhBij)
-
-**小红书号**　<code>63633132548</code>
-
-用小红书扫码，或搜索上方号码，进入主页点「关注」。[查看完整名片](https://ai-frontier-classrep.github.io/teacher-workbench/assets/xiaohongshu-profile-card.jpg)
+用微信扫描二维码，或搜索公众号 ID **yangyunfangongzuoshi**。
 
 <br clear="all">
 
@@ -37,19 +35,19 @@
   </picture>
 </a>
 
-[看五个场景的实机演示 ↗](https://ai-frontier-classrep.github.io/teacher-workbench/#studio) · [查看完整功能说明](https://accounts.iris-pro.com.cn/pages/product.html)
+[看五个场景的实机演示 ↗](https://ai-frontier-classrep.github.io/teacher-workbench/#studio) · [查看完整功能说明](https://teacher.iris-pro.com.cn/pages/product.html)
 
 ### 下载与安装
 
-| 系统 | 安装包 | GitHub 备用下载 | 校验 |
-| --- | --- | --- | --- |
-| Windows 10 / 11，x64 | EXE · 319.7 MiB | [Windows 2.2.9.20261102.5](https://github.com/AI-Frontier-ClassRep/teacher-workbench/releases/latest) | [SHA-256](SHA256.txt) |
-| Apple M 系列芯片，建议 macOS 15 或更新版本 | DMG · 约 286 MiB | [Mac 2.2.9 测试版](https://github.com/AI-Frontier-ClassRep/teacher-workbench/releases/tag/v2.2.9-macos-arm64-test.20261119) | [SHA-256](https://download.iris-pro.com.cn/downloads/SHA256-macos.txt) |
+| 系统 | 安装包 | GitHub 备用下载 |
+| --- | --- | --- |
+| Windows 10 / 11，x64 | EXE · 316.3 MiB | [下载 Windows 免费版](https://github.com/AI-Frontier-ClassRep/teacher-workbench/releases/download/v2.3.1/Teacher-Workbench-2.3.1-Windows-x64.exe) |
+| Apple M 系列芯片，建议 macOS 15 或更新版本 | DMG · 285.9 MiB | [下载 Mac 免费版](https://github.com/AI-Frontier-ClassRep/teacher-workbench/releases/download/v2.3.1/Teacher-Workbench-2.3.1-macOS-arm64.dmg) |
 
-Windows 用户运行安装程序即可。Mac 用户打开 DMG 后，将应用拖入「应用程序」。Mac 测试版使用本地签名，尚未经过 Apple 公证。[查看安装说明](https://accounts.iris-pro.com.cn/pages/help.html#installation)
+Windows 用户运行安装程序即可。Mac 用户打开 DMG 后，将应用拖入「应用程序」。Mac 版使用本地签名，尚未经 Apple 公证。[核对安装包 SHA-256](SHA256.txt) · [查看安装说明](https://teacher.iris-pro.com.cn/pages/help.html#installation)
 
 ### 第一次使用
 
-用手机号注册可免费体验 30 天。在设置中填入自己的模型 API，选择工作区，就可以开始备课。模型 API 和生图调用费用另计。[使用帮助](https://accounts.iris-pro.com.cn/pages/help.html) · [会员与费用](https://accounts.iris-pro.com.cn/pages/membership.html)
+登录后，在设置中填入自己的模型 API 密钥，选择工作区，就可以开始备课。需要生成教学配图时，再配置生图服务。第三方模型和生图服务的调用费用由相应服务商结算。[使用帮助](https://teacher.iris-pro.com.cn/pages/help.html)
 
-**AI 前沿课代表** 出品 · [第三方许可说明](THIRD-PARTY.md)
+**东升二中杨云帆科创名师工作室** 出品 · [第三方许可说明](THIRD-PARTY.md)
