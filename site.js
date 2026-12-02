@@ -96,35 +96,39 @@ document.addEventListener("click", event => {
   const trigger = event.target.closest("[data-preview]");
   if (!trigger) return;
   const isQR = trigger.hasAttribute("data-qr");
+  if (isQR) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+  }
   const { preview, title, scenePreview } = trigger.dataset;
   document.getElementById("viewer-title").textContent = title;
   fullImage.src = preview;
   fullImage.alt = title;
   fullImage.classList.toggle("screenshot-crop", Boolean(scenePreview));
   viewer.dataset.mode = isQR ? "qr" : "image";
-  document.getElementById("save-card").hidden = !isQR;
-  originalLink.hidden = isQR;
+  document.getElementById("wechat-viewer-hint").hidden = !isQR;
   originalLink.href = scenePreview ? "screenshot.html#" + scenePreview : preview;
-  originalLink.textContent = scenePreview ? "在新标签页查看实机截图 ↗" : "打开原图查看细节 ↗";
+  originalLink.textContent = isQR ? "打开二维码原图 ↗" : "打开原图查看细节 ↗";
+  if (scenePreview) originalLink.textContent = "在新标签页查看实机截图 ↗";
   viewer.showModal();
   document.getElementById("viewer-close").focus();
 });
 document.getElementById("viewer-close").addEventListener("click", () => viewer.close());
 viewer.addEventListener("click", event => { if (event.target === viewer) viewer.close(); });
 
-document.getElementById("copy-id").addEventListener("click", async () => {
-  const number = document.getElementById("profile-id");
-  const status = document.getElementById("copy-status");
+document.getElementById("wechat-copy").addEventListener("click", async () => {
+  const account = document.getElementById("wechat-account-id");
+  const status = document.getElementById("wechat-copy-status");
   try {
-    await navigator.clipboard.writeText(number.textContent);
-    status.textContent = "已复制";
+    await navigator.clipboard.writeText(account.textContent.trim());
+    status.textContent = "公众号 ID 已复制";
   } catch {
     const selection = window.getSelection();
     const range = document.createRange();
-    range.selectNodeContents(number);
+    range.selectNodeContents(account);
     selection.removeAllRanges();
     selection.addRange(range);
-    status.textContent = "号码已选中，可复制";
+    status.textContent = "公众号 ID 已选中，请手动复制";
   }
 });
 

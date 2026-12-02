@@ -4,12 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#fafaf9">
-  <meta name="description" content="教师左膀右臂是面向中小学教师的 AI 桌面教学工作台。下载 Windows 或 Mac 版，制作备课单、教案、课件、教学配图和仿真实验。">
+  <meta name="description" content="教师左膀右臂是面向中小学教师的免费 AI 桌面教学工作台。下载 Windows 或 Mac 版，制作备课单、教案、课件、教学配图和仿真实验。">
   <link rel="icon" href="assets/teacher-icon.webp">
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="lower.css">
+  <link rel="stylesheet" href="studio-wechat.css">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="canonical" href="https://accounts.iris-pro.com.cn/">
+  <link rel="canonical" href="https://teacher.iris-pro.com.cn/">
   <title>教师左膀右臂 · AI 桌面教学工作台</title>
   <script defer src="site.js"></script>
 </head>
@@ -19,7 +20,7 @@
   <div class="wrap mast-row">
     <a class="brand" href="#top"><img src="assets/teacher-icon.webp" alt="" width="35" height="35">教师左膀右臂</a>
     <nav aria-label="主导航">
-      <a href="#studio">工作台</a><a href="#follow">小红书</a><a href="#membership">会员</a><a href="#help">帮助</a>
+      <a href="#studio">工作台</a><a href="#follow">工作室</a><a href="#lesson-guide">备课指南</a><a href="#help">帮助</a>
     </nav>
     <div class="mast-actions">
       <a class="git" href="https://github.com/AI-Frontier-ClassRep/teacher-workbench" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub 项目"><img src="assets/brand-github.svg" width="20" height="20" alt=""><span>GitHub</span></a>
@@ -40,31 +41,37 @@
         <h1 id="hero-title">为下一堂课，<br><span>打开新思路。</span></h1>
         <p class="hero-intro">和 AI 一起读教材、写教案、做课件。<br>让备课时的想法，在课堂上展开。</p>
         <div class="hero-downloads">
-          <a href="https://download.iris-pro.com.cn/downloads/%E6%95%99%E5%B8%88%E5%B7%A6%E8%86%80%E5%8F%B3%E8%87%82-2.2.9.20261102.5.exe"><img src="assets/brand-windows.svg" width="19" height="19" alt="">下载 Windows 版</a>
-          <a href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.2.9-mac-arm64-test.dmg"><img src="assets/brand-apple.svg" width="20" height="20" alt="">下载 Mac 测试版</a>
+          <a href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.3.1-Windows-x64.exe"><img src="assets/brand-windows.svg" width="19" height="19" alt="">下载 Windows 版</a>
+          <a href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.3.1-macOS-arm64.dmg"><img src="assets/brand-apple.svg" width="20" height="20" alt="">下载 Mac 版</a>
         </div>
-        <div class="hero-foot"><span>首次注册免费体验 30 天</span><a href="#studio">看桌面实机 <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-foot"><span>2.3.1 免费版 · 登录即可使用</span><a href="#studio">看桌面实机 <span aria-hidden="true">↓</span></a></div>
       </div>
     </div>
   </section>
 
-  <section class="social" id="follow" aria-labelledby="follow-name">
-    <div class="wrap social-row">
-      <div class="social-person">
-        <img class="avatar" src="assets/ai-frontier-logo.webp" alt="" width="72" height="72">
-        <div><p class="social-label"><img src="assets/xiaohongshu-logo.webp" alt="小红书" width="48" height="25"><span>教师左膀右臂出品人</span></p>
-        <h2 id="follow-name">关注 AI 前沿课代表</h2>
-        <p class="social-description">看新模型、新工具和 AI 实战课拆解。</p></div>
-      </div>
-      <div class="social-actions">
-        <a class="follow-primary" href="https://xhslink.com/m/79b0CqDhBij" target="_blank" rel="noopener noreferrer">去小红书关注 <span aria-hidden="true">↗</span></a>
-        <div class="social-number">
-          <button id="copy-id" type="button" aria-label="复制小红书号 63633132548"><img src="assets/icon-copy.svg" alt="" width="15" height="15">复制小红书号</button>
-          <p>小红书号 <span id="profile-id">63633132548</span></p>
-          <small id="copy-status" role="status"></small>
+  <section class="wechat-studio" id="follow" aria-labelledby="follow-name">
+    <div class="wrap wechat-studio-row">
+      <div class="wechat-about">
+        <img class="wechat-studio-mark" src="assets/studio-logo.png" width="76" height="76" alt="">
+        <div class="wechat-intro">
+          <p class="wechat-location">河南洛阳</p>
+          <h2 id="follow-name">东升二中杨云帆科创名师工作室</h2>
+          <p class="wechat-motto">仰望星空 脚踏实地</p>
         </div>
+        <p class="wechat-story">我们关注中小学课堂里的科创教学。工作室开发了「教师左膀右臂」，帮老师备课、做课件，也把科学实验做成学生能动手操作的模拟。</p>
       </div>
-      <button class="qr-open" data-preview="assets/xiaohongshu-qr.webp" data-title="关注 AI 前沿课代表" data-qr aria-haspopup="dialog" aria-label="放大小红书关注二维码" type="button"><img src="assets/xiaohongshu-qr.webp" width="112" height="112" alt=""><span>扫码关注 · 点按放大</span></button>
+      <div class="wechat-follow">
+        <div class="wechat-contact">
+          <h3>微信公众号</h3>
+          <p class="wechat-account" id="wechat-account-id">yangyunfangongzuoshi</p>
+          <button id="wechat-copy" type="button"><img src="assets/icon-copy.svg" alt="" width="15" height="15">复制公众号 ID</button>
+          <p class="wechat-feedback" role="status" id="wechat-copy-status"></p>
+        </div>
+        <figure class="wechat-code">
+          <a href="assets/studio-wechat-qr.png" data-preview="assets/studio-wechat-qr.png" data-title="工作室微信公众号二维码" data-qr aria-label="放大工作室微信公众号二维码" aria-haspopup="dialog"><img src="assets/studio-wechat-qr.png" width="144" height="144" alt="东升二中杨云帆科创名师工作室微信公众号二维码"></a>
+          <figcaption>微信扫码关注 · 点击放大</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -85,7 +92,7 @@
       <div class="workbench">
         <div class="stage-meta"><span id="screen-label">课前备课</span><span>Mac 实机截图</span></div>
         <button class="workbench-screen" id="real-screen" type="button" data-preview="assets/mac-prep.webp" data-scene-preview="prep" data-title="课前备课 · 桌面实机" aria-label="放大课前备课实机截图">
-          <img class="screenshot-crop" id="screen" src="assets/mac-prep.webp" width="1920" height="1225" alt="课前备课桌面实机界面" loading="lazy">
+          <img class="screenshot-crop" id="screen" src="assets/mac-prep.webp" width="2400" height="1536" alt="课前备课桌面实机界面" loading="lazy">
           <span class="expand"><img src="assets/icon-expand.svg" alt="" width="17" height="17"> 放大</span>
         </button>
       </div>
@@ -95,7 +102,7 @@
         <div id="sample-list" class="samples"><button type="button" class="sample" data-preview="assets/example-prep.webp" data-title="备课思路示例"><img src="assets/example-prep.webp" alt="备课思路示例" loading="lazy"><span>查看示例 ↗</span></button></div>
       </div>
     </div>
-    <a class="more" href="https://accounts.iris-pro.com.cn/pages/product.html">阅读完整功能说明 <img src="assets/icon-external.svg" width="15" height="15" alt=""></a>
+    <a class="more" href="https://teacher.iris-pro.com.cn/pages/product.html">阅读完整功能说明 <img src="assets/icon-external.svg" width="15" height="15" alt=""></a>
   </section>
 <section class="as-download" id="download" aria-labelledby="as-download-title">
   <div class="wrap as-download-inner">
@@ -107,47 +114,47 @@
       <article class="as-platform" aria-labelledby="as-windows-title">
         <h3 id="as-windows-title"><img src="assets/icons/windows.svg" alt="" width="23" height="23">Windows</h3>
         <p class="as-platform-spec">Windows 10 / 11<br>64 位（x64）</p>
-        <a class="as-dl-button" href="https://download.iris-pro.com.cn/downloads/%E6%95%99%E5%B8%88%E5%B7%A6%E8%86%80%E5%8F%B3%E8%87%82-2.2.9.20261102.5.exe"><img src="assets/icons/arrow-down.svg" width="16" height="16" alt="">下载 Windows 版</a>
-        <p class="as-file-info">EXE · 约 320 MiB</p>
-        <a class="as-file-link" href="https://download.iris-pro.com.cn/downloads/SHA256.txt" aria-label="下载 Windows 安装包 SHA-256 校验文件">SHA-256 校验</a>
+        <a class="as-dl-button" href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.3.1-Windows-x64.exe"><img src="assets/icons/arrow-down.svg" width="16" height="16" alt="">下载 Windows 版</a>
+        <p class="as-file-info">EXE · 2.3.1 · 约 316 MiB</p>
+        <a class="as-file-link" href="https://download.iris-pro.com.cn/downloads/SHA256-2.3.1.txt" aria-label="下载 Windows 安装包 SHA-256 校验文件">SHA-256 校验</a>
       </article>
       <article id="download-macos" class="as-platform" aria-labelledby="as-mac-title">
         <h3 id="as-mac-title"><img src="assets/icons/apple.svg" alt="" width="23" height="23">Mac</h3>
         <p class="as-platform-spec">Apple M 系列芯片<br>建议 macOS 15 或更新版本</p>
-        <a class="as-dl-button" href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.2.9-mac-arm64-test.dmg"><img src="assets/icons/apple.svg" width="16" height="16" alt="">下载 Mac 测试版</a>
-        <p class="as-file-info">DMG · 约 286 MiB</p>
-        <a class="as-file-link" href="https://download.iris-pro.com.cn/downloads/SHA256-macos.txt" aria-label="下载 Mac 安装包 SHA-256 校验文件">SHA-256 校验</a>
+        <a class="as-dl-button" href="https://download.iris-pro.com.cn/downloads/Teacher-Workbench-2.3.1-macOS-arm64.dmg"><img src="assets/icons/apple.svg" width="16" height="16" alt="">下载 Mac 版</a>
+        <p class="as-file-info">DMG · 2.3.1 · 约 286 MiB</p>
+        <a class="as-file-link" href="https://download.iris-pro.com.cn/downloads/SHA256-2.3.1.txt" aria-label="下载 Mac 安装包 SHA-256 校验文件">SHA-256 校验</a>
       </article>
     </div>
     <div class="as-install-note">
       <p>Mac 安装包使用本地签名，尚未经过 Apple 公证。</p>
-      <a href="https://accounts.iris-pro.com.cn/pages/help.html#installation">查看安装说明 <img src="assets/icons/arrow-up-right.svg" width="13" height="13" alt=""></a>
+      <a href="https://teacher.iris-pro.com.cn/pages/help.html#installation">查看安装说明 <img src="assets/icons/arrow-up-right.svg" width="13" height="13" alt=""></a>
     </div>
     <div class="as-project">
       <img class="as-gh-icon" src="assets/icons/github.svg" alt="GitHub" width="46" height="46">
       <div class="as-project-copy">
         <h3>teacher-workbench</h3>
-        <p>在 GitHub 查看项目说明、发布记录和备用下载。</p>
-        <a class="as-gh-address" href="https://github.com/AI-Frontier-ClassRep/teacher-workbench" target="_blank" rel="noopener noreferrer">https://github.com/<wbr>AI-Frontier-ClassRep/<wbr>teacher-workbench</a>
+        <p>在 GitHub 查看 2.3.1 免费版发布说明，或下载安装包。</p>
+        <a class="as-gh-address" href="https://github.com/AI-Frontier-ClassRep/teacher-workbench/releases/tag/v2.3.1" target="_blank" rel="noopener noreferrer">查看 2.3.1 免费版发布页</a>
       </div>
-      <a class="as-gh-go" aria-label="在新标签页打开 GitHub 项目 teacher-workbench" href="https://github.com/AI-Frontier-ClassRep/teacher-workbench" target="_blank" rel="noopener noreferrer"><img src="assets/icons/arrow-up-right.svg" alt="" width="19" height="19"></a>
+      <a class="as-gh-go" aria-label="在新标签页打开 GitHub 免费版发布页" href="https://github.com/AI-Frontier-ClassRep/teacher-workbench/releases/tag/v2.3.1" target="_blank" rel="noopener noreferrer"><img src="assets/icons/arrow-up-right.svg" alt="" width="19" height="19"></a>
     </div>
   </div>
 </section>
 
-<section class="as-membership" id="membership" aria-labelledby="as-member-title">
+<section class="as-lesson-guide" id="lesson-guide" aria-labelledby="lesson-guide-title">
+  <span class="legacy-anchor" id="membership" aria-hidden="true"></span>
   <span class="legacy-anchor" id="pricing" aria-hidden="true"></span>
-  <div class="wrap as-member-inner">
-    <div class="as-member-intro">
-      <h2 id="as-member-title">会员与费用</h2>
-      <p>首次使用手机号注册可免费体验 30 天，每个手机号享受一次。到期后按需手动续费。</p>
-      <a class="as-text-link" href="https://accounts.iris-pro.com.cn/pages/membership.html">查看会员说明 <img src="assets/icons/arrow-up-right.svg" alt="" width="14" height="14"></a>
+  <div class="wrap as-guide-inner">
+    <div class="as-guide-intro">
+      <h2 id="lesson-guide-title">从一个备课问题开始</h2>
+      <p>打开「课前备课」，写下课题和学生遇到的困难。例如「教七年级有理数乘法时，学生总把积的符号弄错。能用哪组对比例题让他们自己发现规律？」</p>
+      <a class="as-text-link" href="https://teacher.iris-pro.com.cn/pages/product.html#prep">查看课前备课示例 <img src="assets/icons/arrow-up-right.svg" width="14" height="14" alt=""></a>
     </div>
-    <div class="as-price">
-      <p>体验期后</p>
-      <div class="as-price-number"><span>¥</span><strong>9.90</strong><span> / 30 天</span></div>
-      <p>支付宝单次购买。模型 API 及生图调用费用另计。</p>
-      <a class="as-text-link" href="https://accounts.iris-pro.com.cn/pages/checkout.html" target="_blank" rel="noopener noreferrer">购买 30 天会员 <img src="assets/icons/arrow-up-right.svg" width="14" height="14" alt=""></a>
+    <div class="as-guide-example">
+      <h3>把已有教案做成课件</h3>
+      <p>在「教学课件」中拖入教学设计，说明哪些例题或图示要放进课件。生成的 PowerPoint 文件可以继续编辑。</p>
+      <a class="as-text-link" href="https://teacher.iris-pro.com.cn/pages/product.html#slides">查看教学课件示例 <img src="assets/icons/arrow-up-right.svg" width="14" height="14" alt=""></a>
     </div>
   </div>
 </section>
@@ -157,13 +164,13 @@
   <div class="wrap as-help-inner">
     <div class="as-help-intro">
       <h2 id="as-help-title">常见问题</h2>
-      <a class="as-text-link" href="https://accounts.iris-pro.com.cn/pages/help.html">更多使用帮助 <img src="assets/icons/arrow-up-right.svg" width="14" height="14" alt=""></a>
+      <a class="as-text-link" href="https://teacher.iris-pro.com.cn/pages/help.html">更多使用帮助 <img src="assets/icons/arrow-up-right.svg" width="14" height="14" alt=""></a>
     </div>
     <div class="as-questions">
       <details><summary>第一次使用，需要准备什么？</summary><p>安装桌面应用并登录账号，在设置中配置自己的模型 API，再选择工作区和教学功能开始备课。</p></details>
-      <details><summary>会员会自动续费吗？</summary><p>到期后由你决定是否继续使用。每次手动续费延长 30 天，仍在有效期内的会员会从原到期日继续延长。</p></details>
-      <details><summary>换电脑后，会员和文件怎样迁移？</summary><p>用原手机号登录即可继续使用已有会员。工作区文件保存在本机，换电脑前请自行备份和迁移。</p></details>
-      <details><summary>在哪里处理账号、退款和售后问题？</summary><p>可以通过客服邮箱 <a href="mailto:982241633@qq.com">982241633@qq.com</a> 联系，或查看<a href="https://accounts.iris-pro.com.cn/policies/support">售后支持与账号注销说明</a>。</p></details>
+      <details><summary>使用第三方模型 API 会产生费用吗？</summary><p>教师左膀右臂可以免费使用。调用你配置的第三方模型或生图服务时，相关费用由相应服务商按其规则结算。</p></details>
+      <details><summary>换电脑后，账号和文件怎样迁移？</summary><p>在新电脑上用原手机号登录即可。工作区文件保存在本机，换电脑前请自行备份和迁移。</p></details>
+      <details><summary>使用中遇到问题，怎样联系支持？</summary><p>可以通过客服邮箱 <a href="mailto:982241633@qq.com">982241633@qq.com</a> 联系，或查看<a href="https://teacher.iris-pro.com.cn/policies/support">客服支持与账号注销说明</a>。</p></details>
     </div>
   </div>
 </section>
@@ -172,12 +179,12 @@
 <footer class="as-footer">
   <div class="wrap">
     <div class="as-footer-main">
-      <div class="as-footer-brand"><img src="assets/teacher-icon.webp" width="34" height="34" alt=""><span>教师左膀右臂<small>AI 前沿课代表 出品</small></span></div>
-      <nav aria-label="官网与服务"><a href="https://accounts.iris-pro.com.cn/pages/product.html">软件介绍</a><a href="https://accounts.iris-pro.com.cn/pages/help.html">使用帮助</a><a href="mailto:982241633@qq.com">联系客服</a></nav>
+      <div class="as-footer-brand"><img src="assets/studio-logo.png" width="42" height="42" alt=""><span>东升二中杨云帆科创名师工作室</span></div>
+      <nav aria-label="官网与服务"><a href="https://teacher.iris-pro.com.cn/pages/product.html">软件介绍</a><a href="https://teacher.iris-pro.com.cn/pages/help.html">使用帮助</a><a href="mailto:982241633@qq.com">联系客服</a></nav>
     </div>
     <div class="as-footer-legal">
       <span>© 2026 教师左膀右臂</span>
-      <nav aria-label="政策与备案"><a href="https://accounts.iris-pro.com.cn/policies/terms">服务协议</a><a href="https://accounts.iris-pro.com.cn/policies/privacy">隐私政策</a><a href="https://accounts.iris-pro.com.cn/policies/support">售后政策</a><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">豫ICP备2024093065号</a></nav>
+      <nav aria-label="政策与备案"><a href="https://teacher.iris-pro.com.cn/policies/terms">服务协议</a><a href="https://teacher.iris-pro.com.cn/policies/privacy">隐私政策</a><a href="https://teacher.iris-pro.com.cn/policies/support">客服支持</a><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">豫ICP备2024093065号</a></nav>
     </div>
   </div>
 </footer>
@@ -186,8 +193,7 @@
   <div class="viewer-body">
     <div class="viewer-head"><h2 id="viewer-title"></h2><button class="close" id="viewer-close" type="button" aria-label="关闭预览"><img src="assets/icon-close.svg" width="20" height="20" alt=""></button></div>
     <img class="viewer-image" id="viewer-image" alt="">
-    <p class="qr-guide">用小红书扫一扫，进入主页后点「关注」。<span>在手机上，可长按保存二维码，再从小红书「扫一扫」中选择相册。</span></p>
-    <a id="save-card" href="assets/xiaohongshu-profile-card.jpg" download="AI前沿课代表-小红书名片.jpg" hidden>保存完整小红书名片</a>
+    <p id="wechat-viewer-hint" hidden>用微信扫一扫，或在微信中长按二维码识别。</p>
   </div>
 </dialog>
 </body></html>

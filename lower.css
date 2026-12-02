@@ -1,17 +1,17 @@
-.as-download, .as-membership, .as-help, .as-footer {
+.as-download, .as-lesson-guide, .as-help, .as-footer {
   --as-ink: #142139;
   --as-dim: #536077;
   --as-link: #204caa;
   color: var(--as-ink);
   box-sizing: border-box;
 }
-.as-download h2, .as-membership h2, .as-help h2 {
+.as-download h2, .as-lesson-guide h2, .as-help h2 {
   margin: 0; font-size: clamp(31px, 3.9vw, 58px); font-weight: 700;
   line-height: 1.16; letter-spacing: -.055em;
 }
-.as-download h3, .as-download p, .as-membership p, .as-help p, .as-footer p { margin: 0; }
-.as-download a, .as-membership a, .as-help a, .as-footer a { text-decoration: none; }
-.as-download a:focus-visible, .as-membership a:focus-visible, .as-help :focus-visible, .as-footer a:focus-visible {
+.as-download h3, .as-download p, .as-lesson-guide p, .as-help p, .as-footer p { margin: 0; }
+.as-download a, .as-lesson-guide a, .as-help a, .as-footer a { text-decoration: none; }
+.as-download a:focus-visible, .as-lesson-guide a:focus-visible, .as-help :focus-visible, .as-footer a:focus-visible {
   outline: 3px solid #528bff; outline-offset: 4px;
 }
 .as-download { background: #f1f4f8; padding: clamp(60px, 7vw, 104px) 0; scroll-margin-top: 84px; }
@@ -40,16 +40,13 @@
 .as-gh-address:hover { text-decoration: underline; }
 .as-gh-go { width: 46px; height: 46px; display: grid; place-items: center; background: #25344d; border: 1px solid #42516c; border-radius: 50%; }
 .as-gh-go:hover { background: #354969; }
-.as-membership, .as-help { padding: clamp(55px,6.8vw,96px) 0; background: #fff; scroll-margin-top: 84px; }
-.as-member-inner, .as-help-inner { display: grid; align-items: center; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(30px,8vw,120px); }
-.as-member-intro > p { max-width: 455px; margin: 18px 0; font-size: 16px; line-height: 1.8; color: var(--as-dim); }
-.as-price { padding: 0 0 0 clamp(30px,5vw,72px); border-left: 1px solid #dce3eb; }
-.as-price p { color: var(--as-dim); font-size: 14px; line-height: 1.65; }
-.as-price-number { margin: 4px 0 12px; line-height: 1.04; color: var(--as-ink); }
-.as-price-number strong { font-size: clamp(50px,5.5vw,86px); font-weight: 650; letter-spacing: -.065em; }
-.as-price-number span:first-child { font-size: 30px; font-weight: 550; margin-right: 4px; }
-.as-price-number span:last-child { color: var(--as-dim); font-size: 16px; }
-.as-price .as-text-link { margin-top: 16px; }
+.as-lesson-guide, .as-help { padding: clamp(55px,6.8vw,96px) 0; background: #fff; scroll-margin-top: 84px; }
+.as-guide-inner, .as-help-inner { display: grid; align-items: center; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(30px,8vw,120px); }
+.as-guide-intro > p { max-width: 455px; margin: 18px 0; font-size: 16px; line-height: 1.8; color: var(--as-dim); }
+.as-guide-example { padding: 0 0 0 clamp(30px,5vw,72px); border-left: 1px solid #dce3eb; }
+.as-guide-example h3 { margin: 0 0 12px; font-size: clamp(22px,2.3vw,34px); line-height: 1.2; }
+.as-guide-example p { color: var(--as-dim); font-size: 14px; line-height: 1.65; }
+.as-guide-example .as-text-link { margin-top: 16px; }
 .as-help { padding-top: 0; }
 .as-help-inner { align-items: start; border-top: 1px solid #dce3eb; padding-top: clamp(34px,5vw,74px); grid-template-columns: .77fr 1.23fr; }
 .as-help-intro > a { margin-top: 16px; }
@@ -85,9 +82,9 @@
   .as-project p { font-size: 13px; margin-block: 6px; }
   .as-gh-address { font-size: 13px; }
   .as-gh-go { display: none; }
-  .as-member-inner, .as-help-inner { grid-template-columns: 1fr; gap: 22px; }
-  .as-price { border-left: 0; border-top: 1px solid #dce3eb; padding: 19px 0 0; }
-  .as-member-intro > p { font-size: 14px; margin-block: 11px; }
+  .as-guide-inner, .as-help-inner { grid-template-columns: 1fr; gap: 22px; }
+  .as-guide-example { border-left: 0; border-top: 1px solid #dce3eb; padding: 19px 0 0; }
+  .as-guide-intro > p { font-size: 14px; margin-block: 11px; }
   .as-footer-main, .as-footer-legal { flex-direction: column; align-items: flex-start; gap: 8px; }
   .as-footer nav { gap: 4px 13px; }
 }

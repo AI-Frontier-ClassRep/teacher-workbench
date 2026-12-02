@@ -1,0 +1,171 @@
+.wechat-studio {
+  background: #f6f8fa;
+  border-block: 1px solid #e0e6eb;
+}
+
+.wechat-studio-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  padding-block: clamp(24px, 3vw, 40px);
+}
+
+.wechat-about {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px 20px;
+}
+
+.wechat-studio-mark {
+  width: clamp(60px, 5.3vw, 76px);
+  height: auto;
+}
+
+.wechat-location {
+  margin-bottom: 4px;
+  color: #426386;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .08em;
+}
+
+.wechat-intro h2 {
+  font-size: clamp(21px, 2.05vw, 29px);
+  line-height: 1.38;
+  color: var(--ink);
+}
+
+.wechat-motto {
+  margin-top: 4px;
+  color: #426386;
+  font-size: 15px;
+  font-weight: 550;
+  letter-spacing: .06em;
+}
+
+.wechat-story {
+  grid-column: 2;
+  max-width: 38em;
+  color: #465467;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.wechat-follow {
+  display: flex;
+  gap: clamp(18px, 2.6vw, 38px);
+  align-items: center;
+  border-left: 1px solid #d7dfe8;
+  padding-left: clamp(25px, 3.4vw, 50px);
+}
+
+.wechat-contact {
+  min-width: 0;
+  position: relative;
+}
+
+.wechat-contact h3 {
+  color: var(--ink);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.wechat-account {
+  margin: 3px 0 10px;
+  color: #43556b;
+  font-size: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+#wechat-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  border: 1px solid #b9c8d9;
+  background: #fff;
+  padding: 0 13px;
+  border-radius: 22px;
+  color: #274665;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#wechat-copy:hover { background: #edf3fa; }
+
+.wechat-feedback:not(:empty) {
+  position: absolute;
+  top: 100%;
+  margin-top: 5px;
+  color: #335774;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.wechat-code { flex: none; margin: 0; text-align: center; }
+
+.wechat-code a {
+  display: block;
+  background: #fff;
+  border: 1px solid #d8e0e8;
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+
+.wechat-code img {
+  width: 144px;
+  height: 144px;
+  border-radius: 8px;
+}
+
+.wechat-code img, #viewer[data-mode=qr] .viewer-image {
+  image-rendering: pixelated;
+  -webkit-touch-callout: default;
+}
+
+.wechat-code figcaption, #wechat-viewer-hint {
+  margin-top: 5px;
+  color: #556574;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+#viewer[data-mode=qr] .viewer-image {
+  width: min(100%, 340px);
+  max-height: min(65dvh, 340px);
+}
+
+.as-footer-brand span { white-space: nowrap; }
+
+@media (max-width: 950px) {
+  .wechat-studio-row { gap: 24px; }
+  .wechat-about { gap: 12px; }
+  .wechat-story { grid-column: 1 / -1; }
+  .wechat-follow { gap: 14px; padding-left: 22px; }
+}
+
+@media (max-width: 740px) {
+  .wechat-studio-row { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .wechat-intro h2 { font-size: clamp(17px, 5vw, 22px); }
+  .wechat-studio-mark { width: 54px; }
+  .wechat-motto { font-size: 13px; }
+  .wechat-follow {
+    justify-content: space-between;
+    border-left: 0;
+    border-top: 1px solid #d7dfe8;
+    padding: 18px 0 0;
+  }
+  .wechat-contact h3 { font-size: 16px; }
+  .wechat-account { font-size: 14px; }
+}
+
+@media (max-width: 365px) {
+  .wechat-follow { gap: 8px; }
+  .wechat-account { font-size: 12px; }
+  .mast nav a:nth-child(2)[href="#follow"] { display: inline-flex; }
+}
